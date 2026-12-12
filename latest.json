@@ -1,16 +1,16 @@
 {
+  "panel": {
+    "vc": 136,
+    "vn": "78.43-sys",
+    "size": 115091,
+    "md5": "203c5029e937d59cc7bc1d34be11a01d",
+    "url": "https://aka.doubaocdn.com/s/1pbVyB3VP7"
+  },
   "phone": {
     "vc": 33,
     "vn": "5.3",
     "size": 49611,
     "md5": "50b4e1b2748e2c1daf3f24da2ddf8c74",
     "url": "https://aka.doubaocdn.com/s/bU2aHWKBYO"
-  },
-  "panel": {
-    "vc": 135,
-    "vn": "78.42-sys",
-    "size": 115091,
-    "md5": "e8f307aac7503bec0fbc6e1631ce14dc",
-    "url": "https://aka.doubaocdn.com/s/CZShdfxd2H"
   }
 }
