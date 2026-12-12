@@ -1,16 +1,16 @@
 {
   "phone": {
-    "vc": 31,
-    "vn": "5.1",
+    "vc": 32,
+    "vn": "5.2",
     "size": 49611,
-    "md5": "cfa22d78eb7a930efea10b1eab0fb98a",
-    "url": "https://aka.doubaocdn.com/s/PGFiweqAji"
+    "md5": "3391c39a0ecbe58616b67bdd6c4f5560",
+    "url": "https://aka.doubaocdn.com/s/K1TxKV0AfE"
   },
   "panel": {
-    "vc": 133,
-    "vn": "78.40-sys",
-    "size": 110995,
-    "md5": "67e3520bc22848f882e5cd58e69766d1",
-    "url": "https://aka.doubaocdn.com/s/J9asVUViUq"
+    "vc": 134,
+    "vn": "78.41-sys",
+    "size": 115091,
+    "md5": "028e1d07cd6c010303e2b6b8896baf93",
+    "url": "https://aka.doubaocdn.com/s/B93wzCrp1v"
   }
 }
